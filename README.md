@@ -9,4 +9,4 @@ Driver for MOTU PCI-424 Catalina/Tahoe
 
 Минимальная версия мак ос Catalina, тестировалось в Tahoe.
 
-С обсуждением или вопросами сюда AppleLife
+С обсуждением или вопросами сюда [AppleLife](https://applelife.ru/threads/motu-pci-424.2979532/)
