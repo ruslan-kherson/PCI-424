@@ -7,7 +7,7 @@ Driver for MOTU PCI-424 Catalina/Tahoe
 "sudo killall coreaudiod", так как утилита Audio-Midi Setup захватывает управление драйвером. Использовать Audio-Midi Setup не рекомендуется.
 
 Для полной работоспособности GueMix FX, необходимо частично отключить SIP. Значение в Clover 0002 (ALLow
-Unrestricted FS). Либо переподписать приложение (наличие Command Line Tools for Xcode):
+Unrestricted FS). Либо переподписать приложение :
 
 Снимите атрибуты карантина и лишние метаданные. Это предотвратит ошибку при переподписи
 
